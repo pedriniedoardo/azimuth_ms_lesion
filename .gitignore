@@ -1,0 +1,11 @@
+# folders
+data/
+out/
+.Rproj.user/
+
+# files
+.Rhistory
+*.Rproj
+.Rprofile
+*.log
+*.zip
